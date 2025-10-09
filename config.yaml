@@ -1,0 +1,21 @@
+sites:
+  pipesupullit:
+    delay_seconds: 4 #Seconds to wait between searches to not hammer the servers
+    searches:
+      - make: TOYOTA
+        model: [CAMRY, AVALON, HIGHLANDER, RAV4, CAMRY SOLARA, SIENNA, COROLLA]
+        year_min: #Leave blank for all years
+        year_max: #Leave blank for all years
+      - make: FORD
+        model: [MUSTANG, F150]
+        year_min: 2002
+        year_max: 2019
+
+  uapi:
+    delay_seconds: 4 #Seconds to wait between searches to not hammer the servers
+    locations: [North Shreveport, Bossier City, South Shreveport] #Texarkana, Monroe, Alexandria
+    searches:
+      - make: TOYOTA
+        model: [CAMRY, AVALON, HIGHLANDER, RAV4, CAMRY SOLARA, SIENNA, COROLLA]
+        year_min: 2002
+        year_max: 2019
